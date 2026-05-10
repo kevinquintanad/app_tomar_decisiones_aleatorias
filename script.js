@@ -2,8 +2,8 @@
   'use strict';
 
   const SVG_NS = 'http://www.w3.org/2000/svg';
-  const SPIN_MS = 4200;
-  const PHRASE_INTERVAL = 650;
+  const SPIN_MS = 6000;
+  const PHRASE_INTERVAL = 800;
 
   const card = document.getElementById('card');
   const form = document.getElementById('options-form');
